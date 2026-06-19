@@ -1,0 +1,8 @@
+{
+  "name": "Al Maha Coffee Lab",
+  "description": "Browse our specialty cafe menu in Doha, customize Qatari specialty brews like Karak and Arabic coffee, and order directly on mobile linked to Talabat Qatar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
